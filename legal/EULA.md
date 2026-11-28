@@ -1,192 +1,159 @@
-# Control Deck — End User License Agreement
+# Control Deck Terms
 
-_Last updated: 2026-07-08_
+_Updated November 28, 2026. It replaces the terms dated November 19, 2026._
 
-Control Deck ("the Software") is developed and distributed by an individual sole
-developer operating as Control Deck ("the Developer", "I", or "me"), not a
-company. This End User License Agreement (the "Agreement") is a binding contract
-between you ("you" or "the User") and the Developer. By installing, copying,
-activating, or using the Software, you agree to this Agreement. If you do not
-agree, do not install or use the Software, and request a refund if you have
-already purchased it.
+These terms are the license agreement between you and me, the developer of the Control Deck app. I am one developer, not a company. When you install, activate, or use the app, you agree to these terms.
 
-## 1. Eligibility
+If you don't agree, don't install or use the app. If you already paid, ask for a refund.
 
-You must be at least 18 years old, or the age of majority in your jurisdiction if
-that is higher, and able to form a binding contract, to use the Software. If you
-use the Software on behalf of an organization, you represent that you are
-authorized to bind that organization to this Agreement.
+- **One payment.** The Founder license costs $99.99 once. No subscription.
+- **Two devices.** One license key works on 2 devices that you control.
+- **7-day refund.** Ask within 7 days of your purchase and you get a full refund.
+- **Agents act for you.** Agents run commands and change files on your machine. You are responsible for what they do.
 
-## 2. Your license and purchase
+## 1. Who can use it
 
-Control Deck is paid software, licensed not sold. For the founder launch the
-Developer offers a one-time **Founder license** to the first 400 customers: a
-single payment (currently USD $99.99) for a perpetual license to the Software.
-Payment is processed by Stripe, Inc., and your purchase is also subject to
-Stripe's terms. Each license may be activated on up to **two (2) devices** that
-you personally control, for example a desktop and a laptop.
+You must be 18 or older. If the age of majority where you live is higher, you must be that age. You must be able to enter a binding contract.
 
-## 3. What your license covers
+If you use the app for an organization, you confirm that you have the authority to accept these terms for it.
 
-Your Founder license is perpetual: it covers the current version of the Software
-and all updates and future versions the Developer makes generally available under
-the same product, for as long as the Software is offered, at no additional
-charge. The Developer may add, change, remove, or discontinue features,
-integrations, or the Software itself at any time, and does not promise any
-specific feature, level of availability, update cadence, or support. Features that
-rely on third-party services remain subject to those services' availability and
-terms.
+## 2. What you buy
 
-## 4. Refunds and consumer rights
+Control Deck is paid software. You buy a license to use it. You don't buy the software itself.
 
-**7-day money-back guarantee.** If the Software is not right for you, email
-license@ctrldeck.dev within **seven (7) days** of your purchase for a full
-refund. When a refund is issued, your license is revoked and you must stop using
-and remove the Software from all devices.
+The Founder license is for the first 400 customers. It is one payment, USD $99.99 today, for a license that does not expire.
 
-This voluntary guarantee is in addition to, and does not limit, any mandatory
-statutory rights you have as a consumer under the laws of your own country. Where
-the law gives you a right of withdrawal for digital purchases (for example, the
-14-day right in the European Union and the United Kingdom), that right applies
-according to that law; note that in many jurisdictions this right can end once you
-begin downloading or using the Software with your consent. Nothing in this
-Agreement waives rights that cannot be waived under applicable consumer law.
+Stripe processes the payment. Stripe's terms also apply to your purchase.
 
-## 5. License grant
+You can activate one license on up to 2 devices that you control, for example a desktop and a laptop.
 
-Subject to this Agreement and your payment, the Developer grants you a personal,
-non-exclusive, non-transferable, non-sublicensable, revocable license to install
-and use the Software on up to two (2) devices you control, for your own use. The
-Software is licensed, not sold, and all rights not expressly granted are reserved
-by the Developer.
+## 3. What the license covers
 
-## 6. Restrictions
+The Founder license covers the current version of the app. It also covers every update and later version of Control Deck that I release to all customers, at no extra charge, for as long as I offer the app.
 
-You may not: (a) resell, sublicense, rent, lease, lend, redistribute, publish,
-share, or transfer the Software or your license key, or make either available to
-any third party; (b) reverse engineer, decompile, or disassemble the Software, or
-attempt to derive its source code, except to the extent applicable law expressly
-permits despite this limitation; (c) circumvent, disable, or tamper with any
-license activation, entitlement, or security mechanism; (d) remove, obscure, or
-alter any proprietary notices; or (e) use the Software in violation of any
-applicable law or third-party terms.
+I can add, change, remove, or stop a feature, an integration, or the whole app at any time. I don't promise a specific feature, a level of availability, an update schedule, or support.
 
-## 7. AI agents and command execution — your responsibility
+A feature that depends on another company's service works only while that service is available. That company's terms apply to it.
 
-The Software orchestrates third-party AI coding agents and command-line tools that
-can **execute commands, run code, read and modify files, install software, make
-network requests, and change your system and data**. You are solely responsible
-for everything the Software and any agent does on your behalf, including reviewing
-and approving actions, maintaining backups, and operating in an environment whose
-risk you accept. The Developer is not responsible for any action taken by any
-agent, model, or tool, or for any resulting loss or damage.
+## 4. Refunds
 
-## 8. Third-party software and services
+You get a full refund if you ask within 7 days of your purchase. Email **license@ctrldeck.dev**. The [Refund](https://ctrldeck.dev/refund/) page has the steps.
 
-The Software integrates with third-party tools, command-line interfaces, AI
-models, and services that are governed by their own terms, licenses, and privacy
-policies and may incur their own costs. You are responsible for complying with
-those terms and for any fees they charge. The Developer does not control and is
-not responsible for third-party software or services, including their
-availability, changes, or discontinuation.
+After a refund, I revoke the license. You must stop using the app and remove it from all your devices.
 
-## 9. Your data and privacy
+This guarantee adds to the rights that the law of your country gives you as a consumer. It does not limit them. Some laws give you a right to withdraw from a digital purchase, for example 14 days in the European Union and the United Kingdom. That right applies as that law says. In many places, it can end when you start to download or use the app with your consent.
 
-The Software is local-first and stores your decks, settings, and credentials on
-your own device. To activate and periodically re-validate your license, the
-Software sends your license key and a device identifier and name to the
-Developer's licensing server; it does not send your decks, prompts, or file
-contents. See the Privacy Note for details. You are responsible for backing up
-your data.
+These terms don't take away a right that the law does not let you give up.
 
-## 10. Disclaimer of warranties
+## 5. What you can do
 
-THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND WITHOUT
-WARRANTY OF ANY KIND. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE
-DEVELOPER DISCLAIMS ALL WARRANTIES, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING ANY
-IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE,
-AND NON-INFRINGEMENT, AND ANY WARRANTY THAT THE SOFTWARE WILL BE UNINTERRUPTED,
-SECURE, ERROR-FREE, OR FREE OF DATA LOSS. Some jurisdictions do not allow the
-exclusion of implied warranties or of certain consumer guarantees, so some of the
-above may not apply to you; in that case such warranties are limited to the
-minimum scope and shortest duration permitted by law.
+If you have paid and you follow these terms, I give you a license to install and use the app on up to 2 devices that you control, for your own use.
 
-## 11. Limitation of liability
+The license is personal and non-exclusive. You can't transfer it or sublicense it. I can revoke it.
 
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE DEVELOPER WILL NOT BE
-LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR
-PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, DATA, USE, GOODWILL, OR
-BUSINESS, ARISING OUT OF OR RELATED TO THE SOFTWARE OR THIS AGREEMENT, UNDER ANY
-THEORY OF LIABILITY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. TO THE
-MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE DEVELOPER'S TOTAL AGGREGATE
-LIABILITY FOR ALL CLAIMS RELATING TO THE SOFTWARE WILL NOT EXCEED THE GREATER OF
-THE AMOUNT YOU PAID FOR THE SOFTWARE IN THE TWELVE MONTHS BEFORE THE CLAIM OR USD
-$50. Some jurisdictions do not allow the exclusion or limitation of certain
-damages, so some of the above may not apply to you. Nothing in this Agreement
-limits liability for fraud, for gross negligence or willful misconduct, for death
-or personal injury caused by negligence, or for any other liability that cannot be
-limited under applicable law.
+I keep every right that these terms don't give you.
 
-## 12. Indemnification
+## 6. What you can't do
 
-To the extent permitted by applicable law, you agree to defend, indemnify, and
-hold the Developer harmless from any claims, damages, liabilities, and expenses
-(including reasonable legal fees) arising from your use of the Software, your
-content, the actions you direct agents to take, or your violation of this
-Agreement or any third-party terms. This section does not apply to the extent a
-claim arises from the Developer's own willful misconduct, or where such indemnity
-is limited by mandatory consumer law.
+You must not do any of these:
 
-## 13. Export and sanctions compliance
+- Resell, sublicense, rent, lease, lend, redistribute, publish, share, or transfer the app or your license key, or make either one available to anyone else.
+- Reverse engineer, decompile, or disassemble the app, or try to get its source code. This does not apply where the law expressly allows it despite this term.
+- Get around, turn off, or tamper with license activation, the license check, or a security feature.
+- Remove, hide, or change a copyright or ownership notice.
+- Use the app in a way that breaks a law or another company's terms.
 
-You represent that you are not located in, and will not use or export the Software
-in violation of the laws of, any country or region subject to comprehensive
-United States or other applicable trade sanctions, and that you are not on any
-government restricted-party or denied-party list. You are responsible for
-complying with all applicable export control and sanctions laws.
+## 7. Agents run commands
 
-## 14. Term and termination
+The app runs AI coding agents and command-line tools from other companies. They can run commands and code, read and change files, install software, make network requests, and change your system and your data.
 
-This Agreement applies until terminated. It terminates automatically if you breach
-it, and the Developer may revoke your license if you breach it or if your purchase
-is refunded, charged back, or otherwise reversed. On termination you must stop
-using and delete the Software from all devices. Sections 5 through 13, 15, and 17
-survive termination.
+**You alone are responsible for everything the app and any agent does for you.** That includes reviewing and approving actions, keeping backups, and working in an environment whose risk you accept.
 
-## 15. Governing law and disputes
+I am not responsible for an action by an agent, a model, or a tool, or for loss or damage that results from it.
 
-This Agreement is governed by the laws of the State of Tennessee, United States,
-without regard to its conflict-of-laws rules, and you consent to the exclusive
-jurisdiction of the state and federal courts located in Tennessee. Nothing in this
-section deprives you of the protection of mandatory consumer-protection
-provisions, or of the right to bring proceedings in the courts, of the country in
-which you live, where applicable law so requires; where those laws conflict with
-this Agreement, they prevail to the minimum extent required.
+## 8. Other companies' tools
 
-## 16. Changes to this Agreement
+The app works with tools, command-line programs, AI models, and services from other companies. Each one has its own terms, license, and privacy policy, and each one can cost money.
 
-The Developer may update this Agreement. Material changes will be presented for
-acceptance again in the app, and continued use after an update takes effect means
-you accept the revised terms. If you do not accept a change, stop using the
-Software.
+You are responsible for following those terms and for paying those fees.
+
+I don't control those tools and services, and I am not responsible for them. That includes when one is unavailable, changes, or ends.
+
+## 9. Your data
+
+Your decks, settings, and saved keys are stored on your machine.
+
+To check your license, the app sends your license key, a random ID for the device, and the Windows name of your computer to my license server. It does that when you activate, each time the app starts, and when you click **Check now** in the **Check license** row of **Settings > License**. The license check does not include your decks, prompts, or files.
+
+The [Privacy](https://ctrldeck.dev/privacy/) page lists everything the app sends.
+
+You are responsible for backups of your data.
+
+## 10. No warranty
+
+> **The app is provided "as is" and "as available", with all faults and without a warranty of any kind.**
+>
+> **To the fullest extent the law allows, I disclaim all warranties, whether express, implied, or statutory. That includes the implied warranties of merchantability, fitness for a particular purpose, title, and non-infringement. It also includes any warranty that the app will run without interruption, be secure, be free of errors, or not lose data.**
+>
+> **Some places don't allow the exclusion of implied warranties or of certain consumer guarantees. If you live in one, some of this may not apply to you. Those warranties are then limited to the smallest scope and the shortest time that the law allows.**
+
+## 11. Limit of liability
+
+> **To the fullest extent the law allows, I am not liable for indirect, incidental, special, consequential, exemplary, or punitive damages. I am also not liable for loss of profits, revenue, data, use, goodwill, or business. This applies to every claim about the app or these terms, under any legal theory, even if I was told that the damage was possible.**
+>
+> **To the fullest extent the law allows, my total liability for all claims about the app is limited to the larger of two amounts: what you paid for the app in the 12 months before the claim, or USD $50.**
+>
+> **Some places don't allow the exclusion or limit of certain damages. If you live in one, some of this may not apply to you. Nothing in these terms limits liability for fraud, for gross negligence or willful misconduct, for death or personal injury caused by negligence, or for anything else that the law does not allow me to limit.**
+
+## 12. Claims from your use
+
+To the extent the law allows, you agree to defend and indemnify me, and to hold me harmless, against claims, damages, liabilities, and costs, including reasonable legal fees, that come from any of these:
+
+- Your use of the app.
+- Your content.
+- Actions that you direct agents to take.
+- Your breach of these terms or of another company's terms.
+
+This clause does not apply to the extent that a claim comes from my own willful misconduct, or where mandatory consumer law limits it.
+
+## 13. Export and sanctions
+
+You confirm that you are not in a country or region under comprehensive trade sanctions of the United States or other sanctions that apply. You confirm that you are not on a government list of restricted or denied parties.
+
+You must not use or export the app in a way that breaks those laws. You are responsible for following all export control and sanctions laws that apply to you.
+
+## 14. When these terms end
+
+These terms apply until they end. They end automatically if you break them.
+
+I can revoke your license if you break these terms, or if your purchase is refunded, charged back, or reversed in another way.
+
+When these terms end, you must stop using the app and delete it from all your devices. Clauses 5 to 13, 15, and 17 continue after these terms end.
+
+## 15. Law and disputes
+
+The laws of the State of Tennessee, United States, govern these terms, without regard to its conflict-of-laws rules. You agree that the state and federal courts in Tennessee have exclusive jurisdiction.
+
+This clause does not take away the protection of mandatory consumer law in the country where you live, or your right to go to the courts of that country, where the law requires that. Where that law conflicts with these terms, that law applies, but only as far as it requires.
+
+## 16. Changes
+
+I can update these terms. When a change is material, the app asks you to accept the new terms.
+
+If you keep using the app after an update takes effect, you accept the new terms. If you don't accept a change, stop using the app.
 
 ## 17. General
 
-If any provision of this Agreement is held unenforceable, the rest remains in
-effect and the unenforceable provision is limited or removed to the minimum extent
-necessary. The Developer's failure to enforce any provision is not a waiver of it.
-You may not assign this Agreement; the Developer may assign it in connection with a
-sale or transfer of the Software or business. Neither party is responsible for
-delays or failures caused by events beyond its reasonable control. This Agreement,
-together with the Privacy Note and any purchase terms shown at checkout, is the
-entire agreement between you and the Developer about the Software and supersedes
-any prior understanding.
+- If a court finds that part of these terms can't be enforced, the rest stays in effect. That part is limited or removed only as far as needed.
+- If I don't enforce a term, I have not given it up.
+- You can't assign these terms to someone else. I can assign them as part of a sale or transfer of the app or the business.
+- Neither party is responsible for a delay or failure caused by events beyond its reasonable control.
+- These terms, the [Privacy](https://ctrldeck.dev/privacy/) page, and any purchase terms shown at checkout are the whole agreement between you and me about the app. They replace anything agreed before.
 
-## 18. Contact and reporting problems
+## 18. Contact
 
-Questions, license help, and refund requests: **license@ctrldeck.dev**. To report
-a problem, use the project's public GitHub issues page with as much detail as you
-can (what you did, what happened, your platform, and relevant logs from Settings →
-Help). **Do not include API keys, tokens, license keys, private prompts, customer
-data, or full terminal transcripts in public issues.** You can reach the issues
-page any time from Settings → Help.
+For questions, license help, and refund requests, email **license@ctrldeck.dev**.
+
+To report a problem in private, click the bug icon in the app's title bar, or go to **Settings > Help** and click **Report a problem**. The form shows what it sends before you send it.
+
+Don't put API keys, tokens, license keys, private prompts, customer data, or full terminal output in a public GitHub issue.
